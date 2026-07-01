@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+._*
+
+# 编辑器
+.vscode/
+.idea/
+
+# 临时 / 中间产物
+*.tmp
+*.log
+videos_compressed/
